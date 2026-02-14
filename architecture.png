@@ -1,0 +1,21 @@
+            Azure Subscription
+                  │
+                  ▼
+         Resource Group
+                  │
+                  ▼
+        Virtual Network (10.1.0.0/16)
+                  │
+                  ▼
+        Backend Subnet (10.1.1.0/24)
+                  │
+                  ▼
+      Private Endpoint (Private IP)
+                  │
+                  ▼
+        Private DNS Zone
+     privatelink.vaultcore.azure.net
+                  │
+                  ▼
+            Azure Key Vault
+          (Public access OFF)
